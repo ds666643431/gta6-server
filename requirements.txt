@@ -1,0 +1,11 @@
+# GTA6手机版 — 免费服务器
+# Render.com 部署用 / 本地测试用
+#
+# 安装: pip install -r requirements.txt
+# 运行: python main.py
+# 部署: push到GitHub → Render.com自动部署
+
+flask==3.0.0
+flask-cors==4.0.0
+flask-socketio==5.3.6
+eventlet==0.36.1

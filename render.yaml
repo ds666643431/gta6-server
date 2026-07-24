@@ -1,0 +1,13 @@
+# Render.com 部署配置
+services:
+  - type: web
+    name: gta6-mobile-server
+    runtime: python
+    plan: free  # 免费套餐
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+    healthCheckPath: /api/health
+    autoDeploy: true
